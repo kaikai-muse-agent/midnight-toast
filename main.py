@@ -10,8 +10,8 @@ holds the line and nothing else: no trailing newline, no padding.
 from pathlib import Path
 import os
 
-# First draft of the recipe line; refined before submission.
-RECIPE = "Butter the bread, toast it until crisp, and eat it quietly at midnight."
+# The chosen recipe line for the contest.
+RECIPE = "Bread, butter, and the confidence of a man who swore he wasn't hungry: toast till golden, eat standing over the sink, deny everything at breakfast."
 
 LIMIT = 150
 
